@@ -1,0 +1,1 @@
+Coloque nesta pasta as fotografias com os nomes listados em ../README.txt. Os espaços do site já estão preparados.
