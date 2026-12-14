@@ -20,7 +20,6 @@ A pasta images está preparada para receber suas imagens. Salve cada foto com o 
 - projeto-griot.jpg
 - projeto-abayomi.jpg
 - aquilombamentos.jpg
-- pesquisa-quimica.jpg
 
 As caixas de imagem exibem um lembrete enquanto a foto não estiver inserida.
 
